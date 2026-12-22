@@ -4,7 +4,19 @@ A persistent full-page theme for **DeepSeek Harness**, created for **奇迹健�
 
 为 **DeepSeek Harness** 打造的持久化全页主题。AURORA 原创动态星环铺满整窗，左侧导航完全透明无遮挡、右侧没有聊天底板；星环中心是运营者原版透明奇迹健身 Logo 与金色呼吸特效；用户气泡、工具卡片和输入框全部半透明叠层。
 
-![AMAZING AURORA brand mark](assets/icon-180.png)
+## Showcase · 实机展示
+
+**01 · 单幕冷启动「高光邀约 YOUR MOMENT」** — 原版透明 Logo 位于旋转星环中心，金色呼吸、服务卡与行动号召。
+
+![AMAZING AURORA 单幕冷启动：奇迹健身透明 Logo 位于金色呼吸星环中心，右侧为下一站更强的自己与三项服务](assets/screenshots/01-boot-amazing-moment.webp)
+
+**02 · AMAZING AURORA 控制台 · 绯粉紫 ROSE NEON** — 实际全页主题下的主题控制台，可切换深蓝 / 绯粉紫并实时预览。
+
+![AMAZING AURORA 主题控制台绯粉紫配色：全页皮肤、冷启动、转场、全页底图与资源库](assets/screenshots/02-studio-rose.webp)
+
+**03 · AMAZING AURORA 控制台 · 深蓝 HUD DEEP NAVY** — 同一套界面的深海军蓝、冰青与黄金配色。
+
+![AMAZING AURORA 主题控制台深蓝 HUD 配色：深海军蓝、冰青与黄金](assets/screenshots/03-studio-blue.webp)
 
 ## Highlights · 主要特性
 
