@@ -1,0 +1,1 @@
+![AURORA DECK: two overlapping full DeepSeek Harness windows, one in deep-navy and cyan-gold HUD skin and one in rose-neon HUD skin, each with themed sidebar, header, chat bubbles, code block and composer](preview.svg)

@@ -1,0 +1,4 @@
+- insert:
+    - id: aurora-deck
+      name: 'dsh-aurora-deck'
+      config: {}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="au-icon-ring" x1="4" y1="3" x2="32" y2="33" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9FF0FF"/>
+      <stop offset="1" stop-color="#35C8F5"/>
+    </linearGradient>
+    <linearGradient id="au-icon-gold" x1="11" y1="10" x2="25" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE066"/>
+      <stop offset="1" stop-color="#FFC107"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 2.6 31.2 10.3v15.4L18 33.4 4.8 25.7V10.3L18 2.6Z" fill="#081B2E"/>
+  <path d="M18 4.3 29.8 11.1v13.8L18 31.7 6.2 24.9V11.1L18 4.3Z" stroke="url(#au-icon-ring)" stroke-width="1.5"/>
+  <path d="M28.6 13.2a11.3 11.3 0 1 0 .1 9.6" stroke="#5FE3FF" stroke-width="1.5" stroke-linecap="round" stroke-opacity=".72"/>
+  <path d="M25.7 11.6a8.8 8.8 0 0 1 2.1 2.2" stroke="#FFD84D" stroke-width="1.7" stroke-linecap="round"/>
+  <g transform="rotate(-18 18 18)">
+    <rect x="10.4" y="17.1" width="15.2" height="1.8" rx=".9" fill="url(#au-icon-gold)"/>
+    <rect x="11.1" y="13.6" width="2.2" height="8.8" rx="1.1" fill="url(#au-icon-gold)"/>
+    <rect x="8.6" y="15.1" width="1.5" height="5.8" rx=".75" fill="#FFE066"/>
+    <rect x="22.7" y="13.6" width="2.2" height="8.8" rx="1.1" fill="url(#au-icon-gold)"/>
+    <rect x="25.9" y="15.1" width="1.5" height="5.8" rx=".75" fill="#FFE066"/>
+  </g>
+  <circle cx="27.5" cy="9.1" r="1.4" fill="#FFE066"/>
+</svg>

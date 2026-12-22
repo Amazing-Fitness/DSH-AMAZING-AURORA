@@ -1,0 +1,61 @@
+{
+  "name": "dsh-aurora-deck",
+  "version": "1.2.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Amazing Fitness Studio",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "hud",
+    "wallpaper",
+    "boot-animation"
+  ],
+  "description": "AURORA DECK — a persistent full-page DeepSeek Harness HUD skin (sidebar, header, composer, menus, settings and plugin pages), plus an Amazing Fitness Studio two-act brand-film cold boot, importable feeds, three boundary transitions and an optional chat wallpaper, styled after the PT Studio mini program.",
+  "homepage": "https://github.com/Amazing-Fitness/dsh-aurora-deck#readme",
+  "bugs": {
+    "url": "https://github.com/Amazing-Fitness/dsh-aurora-deck/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Amazing-Fitness/dsh-aurora-deck.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "examples",
+    "scripts",
+    "assets",
+    "screenshots.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
