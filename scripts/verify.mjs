@@ -17,7 +17,7 @@ const en = JSON.parse(read('locale/en.json'));
 const client = read('client.js');
 
 ok('manifest identity, exports and engine range', () => {
-  assert.equal(pkg.name, 'dsh-aurora-deck');
+  assert.equal(pkg.name, 'dsh-amazing-aurora');
   assert.equal(pkg.version, '1.6.4');
   assert.equal(pkg.engines.dsh, '^0.3.0-rc.4');
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml');

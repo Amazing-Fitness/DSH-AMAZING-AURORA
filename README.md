@@ -1,4 +1,4 @@
-# AMAZING AURORA · dsh-aurora-deck
+# AMAZING AURORA · dsh-amazing-aurora
 
 A persistent full-page theme for **DeepSeek Harness**, created for **奇迹健身工作室 / Amazing Fitness Studio**. AURORA's original animated atmosphere fills the entire window behind an unobstructed sidebar and borderless reading area. At the centre of rotating rings, the operator's original transparent Miracle Fitness logo breathes with golden light.
 
@@ -25,7 +25,7 @@ A persistent full-page theme for **DeepSeek Harness**, created for **奇迹健�
 The npm registry publication is optional and not required. Install the prebuilt tarball attached to the pinned release:
 
 ```sh
-dsh plugin add https://github.com/Amazing-Fitness/dsh-aurora-deck/releases/download/v1.6.4/dsh-aurora-deck-1.6.4.tgz
+dsh plugin add https://github.com/Amazing-Fitness/DSH-AMAZING-AURORA/releases/download/v1.6.4/dsh-amazing-aurora-1.6.4.tgz
 ```
 
 After installation, open the **`AMAZING AURORA`** button in the composer toolbar (left of the model selector). In DeepSeek Harness Desktop, the tarball can also be selected from the plugin manager.
@@ -41,7 +41,7 @@ After installation, open the **`AMAZING AURORA`** button in the composer toolbar
 
 - No telemetry, accounts, API keys, credentials or `.env` access. Host-side `apply()` is empty and registers no tools.
 - Settings: `localStorage['dsh.aurora-deck.settings.v1']`.
-- Imported animation blobs: IndexedDB `dsh-aurora-deck-assets`.
+- Imported animation blobs: IndexedDB `dsh-amazing-aurora-assets`.
 - The transparent logo is the operator's original mini-program asset, included unchanged. No third-party photographs or remote fonts/CDNs are loaded at runtime.
 - Disabling the skin restores the previous native DSH light/dark/system preference. Uninstalling unregisters both themes.
 

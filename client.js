@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-aurora-deck',
+  id: 'dsh-amazing-aurora',
   factory(require) {
     'use strict';
     const React = require('react');
@@ -7,10 +7,10 @@ window.__ModuleLoader__.load({
     try { ReactDOM = require('react-dom'); } catch (_) { ReactDOM = null; }
     const h = React.createElement;
     const { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } = React;
-    const PACKAGE = 'dsh-aurora-deck';
+    const PACKAGE = 'dsh-amazing-aurora';
     const STORAGE_KEY = 'dsh.aurora-deck.settings.v1';
     const COLD_KEY = 'dsh.aurora-deck.cold-shown.v1';
-    const DB_NAME = 'dsh-aurora-deck-assets';
+    const DB_NAME = 'dsh-amazing-aurora-assets';
     const STORE_NAME = 'assets';
     const MAX_ANIMATION_BYTES = 40 * 1024 * 1024;
     const MAX_TRANSITION_BYTES = 100 * 1024;
@@ -1595,7 +1595,7 @@ window.__ModuleLoader__.load({
             h('div', { className: 'au-asset-main au-asset-main--custom' }, h('b', null, item.name), h('small', null, '适用：' + (item.phase === 'any' ? '任意边界' : PHASE_META[item.phase].title) + ' · 建议 ' + item.duration + ' ms · ' + [item.incoming ? 'incoming ' + item.incoming.length + ' 帧' : '', item.outgoing ? 'outgoing ' + item.outgoing.length + ' 帧' : ''].filter(Boolean).join(' / '))),
             h('div', { className: 'au-asset-usage' }, h('button', { type: 'button', className: 'au-icon-btn', title: '删除转场「' + item.name + '」', 'aria-label': '删除转场 ' + item.name, onClick: () => removeTransition(item) }, h(Icon, { name: 'trash', size: 16 })))
           )) : h('div', { className: 'au-empty au-empty--small' }, h(Icon, { name: 'transitions', size: 22 }), h('b', null, '还没有自定义转场'), h('span', null, '下载模板，修改关键帧后导入；它就会出现在“转场”页的可选项里。'))),
-          h('div', { className: 'au-tip' }, h(Icon, { name: 'info', size: 17 }), h('div', null, h('b', null, '本地存储说明'), h('span', null, '设置保存在 localStorage 键 dsh.aurora-deck.settings.v1；导入的动画 Blob 保存在 IndexedDB 数据库 dsh-aurora-deck-assets。清理站点数据会同时移除它们，需要重新导入原文件即可。')))
+          h('div', { className: 'au-tip' }, h(Icon, { name: 'info', size: 17 }), h('div', null, h('b', null, '本地存储说明'), h('span', null, '设置保存在 localStorage 键 dsh.aurora-deck.settings.v1；导入的动画 Blob 保存在 IndexedDB 数据库 dsh-amazing-aurora-assets。清理站点数据会同时移除它们，需要重新导入原文件即可。')))
         );
       }
 
