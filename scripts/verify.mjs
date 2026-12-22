@@ -18,7 +18,7 @@ const client = read('client.js');
 
 ok('manifest identity, exports and engine range', () => {
   assert.equal(pkg.name, 'dsh-aurora-deck');
-  assert.equal(pkg.version, '1.2.0');
+  assert.equal(pkg.version, '1.6.4');
   assert.equal(pkg.engines.dsh, '^0.3.0-rc.4');
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml');
   assert.equal(pkg.dsh.client.inject[0], '@deepseek-ai/dsh-client-ui-conversation');
@@ -26,8 +26,8 @@ ok('manifest identity, exports and engine range', () => {
   for (const f of ['index.js', 'client.js', 'cordis.patch.yml', 'icon.svg', 'README.md', 'LICENSE', 'docs/DETAIL.md', 'docs/DETAIL.zh.md', 'docs/preview.svg']) assert.ok(fs.existsSync(path.join(root, f)), f);
 });
 ok('localised metadata and single-image detail docs', () => {
-  assert.match(zh.meta.title, /AURORA DECK/); assert.ok(zh.meta.description.length > 30);
-  assert.match(en.meta.title, /AURORA DECK/); assert.ok(en.meta.description.length > 30);
+  assert.match(zh.meta.title, /AMAZING AURORA/); assert.ok(zh.meta.description.length > 30);
+  assert.match(en.meta.title, /AMAZING AURORA/); assert.ok(en.meta.description.length > 30);
   assert.equal(zh.meta.detail, 'docs/DETAIL.zh.md');
   assert.equal(en.meta.detail, 'docs/DETAIL.md');
   for (const [doc, img] of [['docs/DETAIL.md', 'preview.svg'], ['docs/DETAIL.zh.md', 'preview.svg']]) {
@@ -44,7 +44,11 @@ ok('icon and fixture asset sanity', () => {
   const icon = read('icon.svg');
   assert.ok(Buffer.byteLength(icon) < 256 * 1024);
   assert.match(icon, /^<svg[^>]+width="36"[^>]+height="36"[^>]+viewBox="0 0 36 36"/);
-  assert.ok(!/<(script|style|image|foreignObject|animate|text)\b/i.test(icon));
+  // v1.4: the old vector dumbbell is replaced by the operator's original
+  // transparent logo PNG (embedded once as data URI; no scripts/styles/text).
+  assert.ok(!/<(script|style|foreignObject|animate|text)\b/i.test(icon));
+  assert.equal((icon.match(/<image\b/g) || []).length, 1);
+  assert.ok(icon.includes('href="data:image/png;base64,'));
   assert.ok(fs.statSync(path.join(root, 'examples/custom-feed-demo.gif')).size > 10000);
 });
 ok('client JavaScript parses', () => { new vm.Script(client, { filename: 'client.js' }); });
@@ -59,6 +63,52 @@ ok('v1.2 brand film, AURORA theme naming and single composer entry are present',
   assert.ok(client.includes('au-nav-card-en'));
   assert.ok(!client.includes('AURORA 换肤'));
   assert.ok(!client.includes('sidebar.footer.action'));
+  assert.ok(client.includes('au-global-atmos'));
+  assert.ok(client.includes('data-au-atmos'));
+  assert.ok(client.includes('is-atmos'));
+  assert.ok(client.includes('data:image/png;base64,'));
+  assert.ok(client.includes('au-miracle-gold-breathe'));
+  assert.ok(client.includes('au-miracle-logo-img'));
+  assert.ok(client.includes('brightness(1.22) contrast(1.10) saturate(.72)'));
+  assert.ok(client.includes('h(WallpaperOrbit),'));
+  assert.ok(client.includes('au-wp-orbit-brand'));
+  assert.ok(!client.includes('au-wp-arcs'));
+  assert.ok(client.includes("strokeDasharray: '610 1338'"));
+  assert.ok(client.includes("strokeDasharray: '280 1869'"));
+  assert.ok(client.includes("strokeDasharray: '300 1447'"));
+  assert.ok(client.includes('au-wp-arc--pink-wide'));
+  assert.ok(client.includes('au-wp-arc--gold-short'));
+  assert.ok(client.includes('au-wp-arc--pink-long'));
+  assert.ok(client.includes('au-wp-arc--gold-long'));
+  assert.ok(client.includes('animation: au-wp-spin 86s linear infinite'));
+  assert.ok(client.includes('animation: au-wp-rev 64s linear infinite'));
+  assert.ok(client.includes("cx: 380, cy: 160, r: 4.5"));
+  assert.ok(client.includes("cx: 380, cy: 86, r: 5.5"));
+  assert.ok(client.includes("cx: 124, cy: 572, r: 4"));
+  assert.ok(client.includes('au-wp-moon--gold-outer'));
+  assert.ok(client.includes('animation: au-wp-rev 54s linear infinite'));
+  assert.ok(client.includes('animation: au-wp-spin 47s linear infinite'));
+  assert.ok(client.includes('animation: au-wp-spin 132s linear infinite'));
+  assert.ok(client.includes('.DXuOLW_root'));
+  assert.ok(client.includes('rgba(var(--au-chat-rgb),.54) 0%, rgba(var(--au-chat-rgb),.34) 55%'));
+  assert.ok(client.includes('html[data-au-atmos="on"] body { --dsw-alias-bg-base'));
+  assert.ok(client.includes('[data-genn-workbench] button[style*="rgb(34, 197, 94)"'));
+  assert.ok(client.includes('color-mix(in srgb, var(--dsw-alias-button-info-fill, #FFD84D) 68%, transparent)'));
+  assert.ok(client.includes('body .cm-stat,'));
+  assert.ok(client.includes('rgba(var(--au-chat-rgb),.27) 0%, rgba(var(--au-chat-rgb),.10) 55%'));
+  assert.ok(client.includes('function ShootingStars'));
+  assert.ok(client.includes('makeMeteor(0, 280)'));
+  assert.ok(client.includes('makeMeteor(1, 1650)'));
+  assert.ok(client.includes('makeMeteor(2, 3100)'));
+  assert.ok(client.includes('au-wp-meteor-fly'));
+  assert.ok(!client.includes("h('div', { className: 'au-wp-shooting' })"));
+  assert.ok(!client.includes('M560 167a278'));
+  assert.ok(!client.includes("className: 'au-wp-ribbons'"));
+  assert.ok(!client.includes('C860 310 1040 700 1290 600'));
+  assert.ok(!client.includes('rotate(-16 320 320)'));
+  assert.ok(!client.includes('TIDE_ART'));
+  assert.ok(!client.includes('data:image/webp'));
+  assert.equal((client.match(/奇迹健身(?!工作室)/g) || []).length, 0);
   assert.ok(!client.includes("'DECK ONLINE'"));
   assert.ok(!client.includes("'唤醒引擎'"));
 });
@@ -204,10 +254,10 @@ ok('12 built-in transitions exist across all three boundaries', () => {
   assert.deepEqual(Object.keys(T.EASINGS), ['smooth', 'sharp', 'elastic', 'linear']);
 });
 
-ok('default timeline equals 5.55 s', () => {
+ok('single-act default timeline equals 3.27 s in the UI formula', () => {
   const d = T.DEFAULT_SETTINGS;
-  const total = d.transitions.entrance.duration + d.acts.act1.dwell + d.transitions.bridge.duration + d.acts.act2.dwell + d.transitions.exit.duration;
-  assert.equal(total, 5550);
+  const total = d.transitions.bridge.duration + d.acts.act2.dwell + d.transitions.exit.duration;
+  assert.equal(total, 3270);
   assert.equal(d.palette, 'blue'); assert.equal(d.acts.act1.source, 'builtin'); assert.equal(d.acts.act2.source, 'builtin');
   assert.equal(d.transitions.entrance.type, 'aperture'); assert.equal(d.transitions.bridge.type, 'shutter'); assert.equal(d.transitions.exit.type, 'dissolve');
   assert.equal(d.wallpaper.variant, 'stellar'); assert.equal(d.wallpaper.motion, true);
