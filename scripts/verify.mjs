@@ -18,7 +18,7 @@ const client = read('client.js');
 
 ok('manifest identity, exports and engine range', () => {
   assert.equal(pkg.name, 'dsh-amazing-aurora');
-  assert.equal(pkg.version, '1.6.4');
+  assert.equal(pkg.version, '1.6.6');
   assert.equal(pkg.engines.dsh, '^0.3.0-rc.4');
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml');
   assert.equal(pkg.dsh.client.inject[0], '@deepseek-ai/dsh-client-ui-conversation');
@@ -49,6 +49,12 @@ ok('icon and fixture asset sanity', () => {
   assert.ok(!/<(script|style|foreignObject|animate|text)\b/i.test(icon));
   assert.equal((icon.match(/<image\b/g) || []).length, 1);
   assert.ok(icon.includes('href="data:image/png;base64,'));
+  // v1.6.6: icon is embedded from the original transparent 2048px logo source,
+  // palette-compressed under DSH's 256 KiB limit; no filter, glow or background.
+  assert.ok(!/filter=|<filter|feDropShadow/i.test(icon));
+  const derived = fs.statSync(path.join(root, 'assets/icon-miracle-2048.png'));
+  assert.equal(derived.size, 168498);
+  assert.ok(fs.statSync(path.join(root, 'assets/logo-miracle.png')).size > 900000);
   assert.ok(fs.statSync(path.join(root, 'examples/custom-feed-demo.gif')).size > 10000);
 });
 ok('client JavaScript parses', () => { new vm.Script(client, { filename: 'client.js' }); });

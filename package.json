@@ -1,61 +1,61 @@
 {
-    "name":  "dsh-amazing-aurora",
-    "version":  "1.6.5",
-    "type":  "module",
-    "license":  "MIT",
-    "author":  "Amazing Fitness Studio",
-    "homepage":  "https://github.com/Amazing-Fitness/DSH-AMAZING-AURORA#readme",
-    "bugs":  {
-                 "url":  "https://github.com/Amazing-Fitness/DSH-AMAZING-AURORA/issues"
-             },
-    "repository":  {
-                       "type":  "git",
-                       "url":  "git+https://github.com/Amazing-Fitness/DSH-AMAZING-AURORA.git"
-                   },
-    "keywords":  [
-                     "deepseek",
-                     "deepseek-harness",
-                     "dsh",
-                     "dsh-plugin",
-                     "theme",
-                     "hud",
-                     "wallpaper",
-                     "boot-animation"
-                 ],
-    "description":  "AMAZING AURORA 鈥?a persistent full-page DeepSeek Harness theme with a seamless original animated orbit atmosphere, translucent chat surfaces and the operator\u0027s original transparent Miracle Fitness logo breathing with gold light at the centre of rotating rings. Includes a single-act Amazing Fitness Studio brand film and importable motion.",
-    "exports":  {
-                    ".":  "./index.js",
-                    "./client":  "./client.js",
-                    "./locale/*.json":  "./locale/*.json",
-                    "./icon":  "./icon.svg"
-                },
-    "files":  [
-                  "index.js",
-                  "client.js",
-                  "cordis.patch.yml",
-                  "locale/*.json",
-                  "docs",
-                  "examples",
-                  "scripts",
-                  "assets",
-                  "screenshots.json",
-                  "icon.svg",
-                  "README.md",
-                  "LICENSE"
-              ],
-    "engines":  {
-                    "dsh":  "^0.3.0-rc.4"
-                },
-    "dsh":  {
-                "bundle":  {
-                               "patch":  "./cordis.patch.yml"
-                           },
-                "client":  {
-                               "platform":  "web",
-                               "immediately":  true,
-                               "inject":  [
-                                              "@deepseek-ai/dsh-client-ui-conversation"
-                                          ]
-                           }
-            }
+  "name": "dsh-amazing-aurora",
+  "version": "1.6.6",
+  "type": "module",
+  "license": "MIT",
+  "author": "Amazing Fitness Studio",
+  "homepage": "https://github.com/Amazing-Fitness/DSH-AMAZING-AURORA#readme",
+  "bugs": {
+    "url": "https://github.com/Amazing-Fitness/DSH-AMAZING-AURORA/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Amazing-Fitness/DSH-AMAZING-AURORA.git"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "hud",
+    "wallpaper",
+    "boot-animation"
+  ],
+  "description": "AMAZING AURORA — a persistent full-page DeepSeek Harness theme with a seamless original animated orbit atmosphere, translucent chat surfaces and the operator's original transparent Miracle Fitness logo breathing with gold light at the centre of rotating rings. Includes a single-act Amazing Fitness Studio brand film and importable motion.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "examples",
+    "scripts",
+    "assets",
+    "screenshots.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
 }
