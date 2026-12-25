@@ -30,6 +30,7 @@ A persistent full-page theme for **DeepSeek Harness**, created for **奇迹健�
 - **Single-act brand film**: the cold boot plays only the retained **高光邀约 YOUR MOMENT** film for 3.27s by default (720ms opening curtain + 1700ms hold + 850ms exit). It features the original transparent logo breathing in gold at the centre of rotated rings, followed by service cards and the call to action. Replaceable with custom video/GIF; skippable with Esc.
 - **Importable transitions**: opening `bridge` and `exit` presets plus custom `dsh-aurora-transition@1` JSON. Imported animations and transitions are stored locally in IndexedDB.
 
+- **v1.6.8 copy refresh**: boot film headline now reads “我们是什么样的人，取决于我们选择成为什么样的人！”, the CTA kicker above “现在，开启你的改变。” is now the English “Now, start your transformation.”, and the listing gallery gains the refreshed boot frame plus two Aurora interface screenshots (home and Plugins).
 - **v1.6.7 packaging fix**: the release tarball is now produced with `pnpm pack` and follows the standard npm layout with every file under `package/` (top-level entry `package/package.json`). Previous tarballs were flat at `./`, which pnpm strips one level from, so DSH could not load the plugin. No runtime behaviour changed.
 - **v1.6.6 package fix**: `package.json` is written as plain UTF-8 without a BOM, so DSH Desktop no longer rejects the bundle at startup and the skin survives a full restart. The manifest description is clean UTF-8 again.
 - **v1.6.6 icon**: the plugin icon is generated directly from the original transparent `assets/logo-miracle.png` (2048×2048 RGBA). It embeds a full-resolution 256-colour palette-compressed copy (`assets/icon-miracle-2048.png`, 168,498 bytes, transparent background, no resize, no crop, no filter, no gold glow), keeping `icon.svg` at 224,867 bytes, under DSH's 256 KiB icon limit.
@@ -40,7 +41,7 @@ A persistent full-page theme for **DeepSeek Harness**, created for **奇迹健�
 The npm registry publication is optional and not required. Install the prebuilt tarball attached to the pinned release:
 
 ```sh
-dsh plugin add https://github.com/Amazing-Fitness/DSH-AMAZING-AURORA/releases/download/v1.6.7/dsh-amazing-aurora-1.6.7.tgz
+dsh plugin add https://github.com/Amazing-Fitness/DSH-AMAZING-AURORA/releases/download/v1.6.8/dsh-amazing-aurora-1.6.8.tgz
 ```
 
 After installation, open the **`AMAZING AURORA`** button in the composer toolbar (left of the model selector). In DeepSeek Harness Desktop, the tarball can also be selected from the plugin manager.

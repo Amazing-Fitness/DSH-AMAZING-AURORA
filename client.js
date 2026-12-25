@@ -949,7 +949,7 @@ window.__ModuleLoader__.load({
               h('span', { className: 'au-reveal au-reveal--v3' }, '下一站，'), h('br'),
               h('em', { className: 'au-reveal au-reveal--v4' }, '更强的自己。')
             ),
-            h('p', { className: 'au-amz2-lede au-reveal au-reveal--v5' }, '不必等状态满格再出发。', h('br'), '练起来，状态自然会来。'),
+            h('p', { className: 'au-amz2-lede au-reveal au-reveal--v5' }, '我们是什么样的人，', h('br'), '取决于我们选择成为什么样的人！'),
             h('div', { className: 'au-amz2-services' }, services.map(s => h('div', { key: s.no, className: 'au-amz2-service au-reveal ' + s.cls },
               h('span', { className: 'au-amz2-service-no' }, s.no),
               h('div', { className: 'au-amz2-service-head' }, h('b', null, s.zh), h('small', null, s.en)),
@@ -957,7 +957,7 @@ window.__ModuleLoader__.load({
             ))),
             h('div', { className: 'au-amz2-cta au-reveal au-reveal--v6' },
               h('span', { className: 'au-amz2-cta-mark' }, h(Icon, { name: 'arrow', size: 19 })),
-              h('div', { className: 'au-amz2-cta-copy' }, h('small', null, 'Amazing Fitness Studio · 奇迹健身工作室'), h('b', null, '现在，开启你的改变。')),
+              h('div', { className: 'au-amz2-cta-copy' }, h('small', null, 'Now, start your transformation.'), h('b', null, '现在，开启你的改变。')),
               h('span', { className: 'au-amz2-cta-tail' }, 'PRIVATE TRAINING')
             )
           )
