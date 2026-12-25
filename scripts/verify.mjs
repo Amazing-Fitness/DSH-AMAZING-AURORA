@@ -18,7 +18,7 @@ const client = read('client.js');
 
 ok('manifest identity, exports and engine range', () => {
   assert.equal(pkg.name, 'dsh-amazing-aurora');
-  assert.equal(pkg.version, '1.6.6');
+  assert.equal(pkg.version, '1.6.7');
   assert.equal(pkg.engines.dsh, '^0.3.0-rc.4');
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml');
   assert.equal(pkg.dsh.client.inject[0], '@deepseek-ai/dsh-client-ui-conversation');
